@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Veg Biryani",
+    "image": "vegbiryani",
+    "ingredients": [
+      "2 cups Basmati Rice",
+      "1 cup Mixed Vegetables(carrot,potato,beans,peas,soya chunks)",
+      "1 Onion (sliced)",
+      "2 Tomatoes",
+      "2 tbsp Biryani Masala",
+      "1 tsp Ginger Garlic Paste",
+      "2 tbsp Oil",
+      "Salt to taste",
+      "Fresh Coriander Leaves"
+    ],
+    "steps": [
+      "Wash and soak basmati rice for 20 minutes.",
+      "Heat oil and saute onions until golden brown.",
+      "Add ginger garlic paste and cook for 1 minute.",
+      "Add tomatoes and cook until soft.",
+      "Add mixed vegetables and biryani masala.",
+      "Add soaked rice and required water.",
+      "Cook on low flame until rice is done.",
+      "Garnish with coriander leaves and serve hot."
+    ]
+  }
+]

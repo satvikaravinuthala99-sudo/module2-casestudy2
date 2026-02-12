@@ -1,0 +1,8 @@
+package project.rv.model
+
+data class Recipe(
+    val name: String,
+    val image: String,
+    val ingredients: List<String>,
+    val steps: List<String>
+)

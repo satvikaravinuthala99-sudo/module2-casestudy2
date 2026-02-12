@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="primaryColor">#81C784</color>
+    <color name="onPrimaryColor">#000000</color>
+
+    <color name="secondaryColor">#FFB74D</color>
+    <color name="onSecondaryColor">#000000</color>
+
+    <color name="backgroundColor">#121212</color>
+    <color name="surfaceColor">#1E1E1E</color>
+
+    <color name="textPrimary">#FFFFFF</color>
+    <color name="textSecondary">#BDBDBD</color>
+
+</resources>
